@@ -1,22 +1,10 @@
 //  Taiga Stream (iOS)
 //  github.com/andrewmichaelpowell
-//
-//  Generates the custom SF Symbols used by the Control Center controls:
-//  taiga.radio.1-32 (the "radio" symbol with the stream number) and
-//  taiga.podcast.1-32 (the "mic" symbol with the podcast number).
-//
-//  The base glyphs are pulled as vectors from the system symbols, the number
-//  is set in SF Pro Rounded, and the glyph is knocked out around the number.
-//
-//  Usage (macOS):
-//    swift Tools/GenerateControlSymbols.swift export "Taiga Stream Widget/Assets.xcassets"
-//    swift Tools/GenerateControlSymbols.swift preview preview.png
 
 import AppKit
 import SwiftUI
 import CoreText
 
-// MARK: PDF -> CGPath
 final class Collector {
 	var ctm = CGAffineTransform.identity
 	var stack: [CGAffineTransform] = []
@@ -104,7 +92,6 @@ func symbolPath(_ name: String, pointSize: CGFloat) -> CGPath {
 	return c.output
 }
 
-// MARK: digits
 func textPath(_ text: String, size: CGFloat) -> CGPath {
 	let base = NSFont.systemFont(ofSize: size, weight: .semibold)
 	let desc = base.fontDescriptor.withDesign(.rounded) ?? base.fontDescriptor
@@ -126,10 +113,7 @@ func textPath(_ text: String, size: CGFloat) -> CGPath {
 	return path
 }
 
-// MARK: composition (y-up coordinates, baseline at 0, cap height 70.459)
 let capHeight: CGFloat = 70.459
-/// A control symbol: the glyph (drawn as the dimmed secondary layer) and the
-/// number (the solid primary layer).
 struct Composed {
 	let glyph: CGPath
 	let digits: CGPath
@@ -176,7 +160,6 @@ func render(_ symbols: [Composed], file: String) {
 	let rep = NSBitmapImageRep(bitmapDataPlanes: nil, pixelsWide: W, pixelsHigh: H, bitsPerSample: 8, samplesPerPixel: 4, hasAlpha: true, isPlanar: false, colorSpaceName: .deviceRGB, bytesPerRow: 0, bitsPerPixel: 0)!
 	let ctx = NSGraphicsContext(bitmapImageRep: rep)!.cgContext
 	ctx.setFillColor(.white); ctx.fill(CGRect(x: 0, y: 0, width: W, height: H))
-	// Same scale for every cell so relative sizes are visible.
 	let maxSide = symbols.map { max($0.all.boundingBoxOfPath.width, $0.all.boundingBoxOfPath.height) }.max() ?? 1
 	for (i, sym) in symbols.enumerated() {
 		let b = sym.all.boundingBoxOfPath
@@ -203,26 +186,23 @@ func make(_ sym: String, _ n: Int, glyphScale: CGFloat? = nil) -> Composed {
 	return compose(symbol: sym, number: n, digitSize: s.size, overhang: s.tuck, drop: s.drop, glyphScale: glyphScale ?? s.scale)
 }
 
-// MARK: Control symbol layout
-//
-// Every control symbol uses the same layout so the number is the same size
-// and in the same place in all 64 controls: the glyph is fitted into a fixed
-// box at the top left, the number sits below and to the right of it with a
-// slight overlap, and every symbol gets the same canvas width (Control Center
-// scales symbols to a fixed width) with its content centered in it.
 
 let glyphBox: CGFloat = 60
+let glyphHeight: CGFloat = {
+	["radio", "mic"].map { sym in
+		let rb = symbolPath(sym, pointSize: 100).normalized().boundingBoxOfPath
+		return rb.height * min(glyphBox / rb.width, glyphBox / rb.height)
+	}.min()!
+}()
 let numberSize: CGFloat = 64
 let overlapX: CGFloat = 14
 let overlapY: CGFloat = 12
 let knockoutGap: CGFloat = 6
 
 func makeControlSymbol(_ sym: String, _ n: Int) -> Composed {
-	// Glyph: fit inside the box, hugging its bottom-right corner (toward
-	// the number).
 	let raw = symbolPath(sym, pointSize: 100).normalized()
 	let rb = raw.boundingBoxOfPath
-	let scale = min(glyphBox / rb.width, glyphBox / rb.height)
+	let scale = min(glyphBox / rb.width, glyphHeight / rb.height)
 	let glyph = raw.copy(using: [
 		CGAffineTransform(translationX: -rb.minX, y: -rb.minY)
 			.concatenating(.init(scaleX: scale, y: scale))
@@ -232,7 +212,6 @@ func makeControlSymbol(_ sym: String, _ n: Int) -> Composed {
 			))
 	])!
 
-	// Number: its top-left corner overlaps the glyph box's bottom-right.
 	let rawDigits = textPath("\(n)", size: numberSize).normalized()
 	let db = rawDigits.boundingBoxOfPath
 	let digits = rawDigits.copy(using: [
@@ -242,7 +221,6 @@ func makeControlSymbol(_ sym: String, _ n: Int) -> Composed {
 		)
 	])!
 
-	// Knock the glyph out around the number, dropping slivers left over.
 	let halo = digits.copy(
 		strokingWithWidth: knockoutGap * 2,
 		lineCap: .round,
@@ -262,7 +240,6 @@ func makeControlSymbol(_ sym: String, _ n: Int) -> Composed {
 		if untouched || b.width * b.height >= 60 { cut.addPath(piece) }
 	}
 
-	// Center the combined image vertically on the cap height.
 	let combined = Composed(glyph: cut, digits: digits)
 	let cb = combined.all.boundingBoxOfPath
 	let shift = CGAffineTransform(
@@ -275,8 +252,6 @@ func makeControlSymbol(_ sym: String, _ n: Int) -> Composed {
 	)
 }
 
-/// The shared canvas width: the widest of all control symbols, plus a
-/// little padding.
 let controlCanvasWidth: CGFloat = {
 	var widest: CGFloat = 0
 	for sym in ["radio", "mic"] {
@@ -292,7 +267,6 @@ if args.count > 2 && args[1] == "preview" {
 	render(ps, file: args[2])
 }
 
-// MARK: SVG export
 func svgPathData(_ path: CGPath, originX: CGFloat, baseline: CGFloat) -> String {
 	func f(_ v: CGFloat) -> String { String(format: "%.3f", v) }
 	func p(_ pt: CGPoint) -> String { "\(f(originX + pt.x)) \(f(baseline - pt.y))" }
@@ -311,19 +285,10 @@ func svgPathData(_ path: CGPath, originX: CGFloat, baseline: CGFloat) -> String 
 	return d
 }
 
-/// Writes a symbol in the SF Symbols 7 template format. The same outline is
-/// used for the Ultralight, Regular and Black small masters, so every weight
-/// draws the same glyph; the path is tagged as the monochrome/hierarchical
-/// primary layer so the system can render it in any symbol rendering mode
-/// (Control Center draws controls with layered rendering, and an untagged
-/// legacy template draws nothing there).
 func symbolSVG(_ symbol: Composed) -> String {
 	let b = symbol.all.boundingBoxOfPath
 	let guide = "style=\"fill:none;stroke:#27AAE1;opacity:1;stroke-width:0.5;\""
 	let margin = "style=\"fill:none;stroke:#00AEEF;stroke-width:0.5;opacity:1.0;\""
-	// The number is the solid primary layer; the glyph is the secondary
-	// layer, which hierarchical rendering draws more transparent (like the
-	// circle in the system's numbered circle symbols).
 	let numberLayer =
 		"monochrome-0 multicolor-0:tintColor hierarchical-0:primary SFSymbolsPreview007AFF"
 	let glyphLayer =
