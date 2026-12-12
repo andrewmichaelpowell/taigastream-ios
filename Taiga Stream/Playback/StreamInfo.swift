@@ -171,6 +171,14 @@ public class StreamInfo: NSObject, ObservableObject {
 		DeutschlandfunkProvider(),
 		SverigesRadioProvider(),
 		CeskyRozhlasProvider(),
+		KEXPProvider(),
+		KCRWProvider(),
+		RadioParadiseProvider(),
+		NTSRadioProvider(),
+		NPRCadenceProvider(),
+		RadioNovaProvider(),
+		TSFJazzProvider(),
+		BauerMediaProvider(),
 		IcecastProvider(),
 	]
 
