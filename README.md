@@ -10,7 +10,6 @@ Taiga Stream puts your favorite live radio stations and podcasts within easy rea
 
 <p align="center">
   <img src="Resources/iPhone1.png" alt="Taiga Stream Radio Presets on iPhone" width="260" />
-  &nbsp;&nbsp;
   <img src="Resources/iPhone2.png" alt="Taiga Stream Podcasts on iPhone" width="260" />
 </p>
 
