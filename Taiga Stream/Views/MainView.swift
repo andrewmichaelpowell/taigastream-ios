@@ -44,7 +44,8 @@ struct MainView: View {
 		-> some View
 	{
 		let isSelected = selectedTab == tab
-		return content
+		return
+			content
 			.opacity(isSelected ? 1 : 0)
 			.allowsHitTesting(isSelected)
 			.accessibilityHidden(!isSelected)

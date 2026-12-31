@@ -212,15 +212,27 @@ public class StreamInfo: NSObject, ObservableObject {
 	}
 
 	func recordLastPlayedStation(_ station: RadioStation) {
-		streamState.set(LastPlayedKind.radio.rawValue, forKey: Self.lastPlayedKindKey)
-		streamState.set(station.id.uuidString, forKey: Self.lastPlayedStationIDKey)
+		streamState.set(
+			LastPlayedKind.radio.rawValue,
+			forKey: Self.lastPlayedKindKey
+		)
+		streamState.set(
+			station.id.uuidString,
+			forKey: Self.lastPlayedStationIDKey
+		)
 		streamState.set(station.url, forKey: Self.lastPlayedStationURLKey)
 		streamState.synchronize()
 	}
 
 	func recordLastPlayedPodcast(_ podcast: Podcast) {
-		streamState.set(LastPlayedKind.podcast.rawValue, forKey: Self.lastPlayedKindKey)
-		streamState.set(podcast.id.uuidString, forKey: Self.lastPlayedPodcastIDKey)
+		streamState.set(
+			LastPlayedKind.podcast.rawValue,
+			forKey: Self.lastPlayedKindKey
+		)
+		streamState.set(
+			podcast.id.uuidString,
+			forKey: Self.lastPlayedPodcastIDKey
+		)
 		streamState.synchronize()
 	}
 
