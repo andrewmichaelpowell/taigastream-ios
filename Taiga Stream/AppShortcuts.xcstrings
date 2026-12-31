@@ -1,0 +1,2433 @@
+{
+  "sourceLanguage" : "en",
+  "strings" : {
+    "Listen to ${podcast} on ${applicationName}" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "ar" : {
+          "stringSet" : {
+            "state" : "translated",
+            "values" : [
+              "الاستماع إلى ${podcast} على ${applicationName}"
+            ]
+          }
+        },
+        "bn" : {
+          "stringSet" : {
+            "state" : "translated",
+            "values" : [
+              "${applicationName}-এ ${podcast} শুনুন"
+            ]
+          }
+        },
+        "ca" : {
+          "stringSet" : {
+            "state" : "translated",
+            "values" : [
+              "Escolta ${podcast} a ${applicationName}"
+            ]
+          }
+        },
+        "cs" : {
+          "stringSet" : {
+            "state" : "translated",
+            "values" : [
+              "Poslouchat ${podcast} v ${applicationName}"
+            ]
+          }
+        },
+        "da" : {
+          "stringSet" : {
+            "state" : "translated",
+            "values" : [
+              "Lyt til ${podcast} i ${applicationName}"
+            ]
+          }
+        },
+        "de" : {
+          "stringSet" : {
+            "state" : "translated",
+            "values" : [
+              "${podcast} in ${applicationName} hören"
+            ]
+          }
+        },
+        "el" : {
+          "stringSet" : {
+            "state" : "translated",
+            "values" : [
+              "Ακρόαση ${podcast} στο ${applicationName}"
+            ]
+          }
+        },
+        "en" : {
+          "stringSet" : {
+            "state" : "translated",
+            "values" : [
+              "Listen to ${podcast} on ${applicationName}"
+            ]
+          }
+        },
+        "en-AU" : {
+          "stringSet" : {
+            "state" : "translated",
+            "values" : [
+              "Listen to ${podcast} on ${applicationName}"
+            ]
+          }
+        },
+        "en-CA" : {
+          "stringSet" : {
+            "state" : "translated",
+            "values" : [
+              "Listen to ${podcast} on ${applicationName}"
+            ]
+          }
+        },
+        "en-GB" : {
+          "stringSet" : {
+            "state" : "translated",
+            "values" : [
+              "Listen to ${podcast} on ${applicationName}"
+            ]
+          }
+        },
+        "es" : {
+          "stringSet" : {
+            "state" : "translated",
+            "values" : [
+              "Escuchar ${podcast} en ${applicationName}"
+            ]
+          }
+        },
+        "fi" : {
+          "stringSet" : {
+            "state" : "translated",
+            "values" : [
+              "Kuuntele ${podcast} sovelluksessa ${applicationName}"
+            ]
+          }
+        },
+        "fr" : {
+          "stringSet" : {
+            "state" : "translated",
+            "values" : [
+              "Écouter ${podcast} sur ${applicationName}"
+            ]
+          }
+        },
+        "fr-CA" : {
+          "stringSet" : {
+            "state" : "translated",
+            "values" : [
+              "Écouter ${podcast} sur ${applicationName}"
+            ]
+          }
+        },
+        "gu" : {
+          "stringSet" : {
+            "state" : "translated",
+            "values" : [
+              "${applicationName} પર ${podcast} સાંભળો"
+            ]
+          }
+        },
+        "he" : {
+          "stringSet" : {
+            "state" : "translated",
+            "values" : [
+              "האזן ל-${podcast} ב-${applicationName}"
+            ]
+          }
+        },
+        "hi" : {
+          "stringSet" : {
+            "state" : "translated",
+            "values" : [
+              "${applicationName} पर ${podcast} सुनें"
+            ]
+          }
+        },
+        "hr" : {
+          "stringSet" : {
+            "state" : "translated",
+            "values" : [
+              "Slušaj ${podcast} u ${applicationName}"
+            ]
+          }
+        },
+        "hu" : {
+          "stringSet" : {
+            "state" : "translated",
+            "values" : [
+              "${podcast} hallgatása a ${applicationName} alkalmazásban"
+            ]
+          }
+        },
+        "id" : {
+          "stringSet" : {
+            "state" : "translated",
+            "values" : [
+              "Dengarkan ${podcast} di ${applicationName}"
+            ]
+          }
+        },
+        "it" : {
+          "stringSet" : {
+            "state" : "translated",
+            "values" : [
+              "Ascolta ${podcast} su ${applicationName}"
+            ]
+          }
+        },
+        "ja" : {
+          "stringSet" : {
+            "state" : "translated",
+            "values" : [
+              "${applicationName}で${podcast}を聴く"
+            ]
+          }
+        },
+        "kn" : {
+          "stringSet" : {
+            "state" : "translated",
+            "values" : [
+              "${applicationName} ನಲ್ಲಿ ${podcast} ಕೇಳಿ"
+            ]
+          }
+        },
+        "ko" : {
+          "stringSet" : {
+            "state" : "translated",
+            "values" : [
+              "${applicationName}에서 ${podcast} 듣기"
+            ]
+          }
+        },
+        "ml" : {
+          "stringSet" : {
+            "state" : "translated",
+            "values" : [
+              "${applicationName}-ൽ ${podcast} കേൾക്കുക"
+            ]
+          }
+        },
+        "mr" : {
+          "stringSet" : {
+            "state" : "translated",
+            "values" : [
+              "${applicationName} वर ${podcast} ऐका"
+            ]
+          }
+        },
+        "ms" : {
+          "stringSet" : {
+            "state" : "translated",
+            "values" : [
+              "Dengar ${podcast} di ${applicationName}"
+            ]
+          }
+        },
+        "nb" : {
+          "stringSet" : {
+            "state" : "translated",
+            "values" : [
+              "Lytt til ${podcast} i ${applicationName}"
+            ]
+          }
+        },
+        "nl" : {
+          "stringSet" : {
+            "state" : "translated",
+            "values" : [
+              "Luister naar ${podcast} in ${applicationName}"
+            ]
+          }
+        },
+        "or" : {
+          "stringSet" : {
+            "state" : "translated",
+            "values" : [
+              "${applicationName} ରେ ${podcast} ଶୁଣନ୍ତୁ"
+            ]
+          }
+        },
+        "pa" : {
+          "stringSet" : {
+            "state" : "translated",
+            "values" : [
+              "${applicationName} ਉੱਤੇ ${podcast} ਸੁਣੋ"
+            ]
+          }
+        },
+        "pl" : {
+          "stringSet" : {
+            "state" : "translated",
+            "values" : [
+              "Słuchaj ${podcast} w ${applicationName}"
+            ]
+          }
+        },
+        "pt" : {
+          "stringSet" : {
+            "state" : "translated",
+            "values" : [
+              "Ouvir ${podcast} no ${applicationName}"
+            ]
+          }
+        },
+        "pt-BR" : {
+          "stringSet" : {
+            "state" : "translated",
+            "values" : [
+              "Ouvir ${podcast} no ${applicationName}"
+            ]
+          }
+        },
+        "pt-PT" : {
+          "stringSet" : {
+            "state" : "translated",
+            "values" : [
+              "Ouvir ${podcast} no ${applicationName}"
+            ]
+          }
+        },
+        "ro" : {
+          "stringSet" : {
+            "state" : "translated",
+            "values" : [
+              "Ascultă ${podcast} în ${applicationName}"
+            ]
+          }
+        },
+        "ru" : {
+          "stringSet" : {
+            "state" : "translated",
+            "values" : [
+              "Слушать ${podcast} в ${applicationName}"
+            ]
+          }
+        },
+        "sk" : {
+          "stringSet" : {
+            "state" : "translated",
+            "values" : [
+              "Počúvať ${podcast} v ${applicationName}"
+            ]
+          }
+        },
+        "sl" : {
+          "stringSet" : {
+            "state" : "translated",
+            "values" : [
+              "Poslušaj ${podcast} v ${applicationName}"
+            ]
+          }
+        },
+        "sv" : {
+          "stringSet" : {
+            "state" : "translated",
+            "values" : [
+              "Lyssna på ${podcast} i ${applicationName}"
+            ]
+          }
+        },
+        "ta" : {
+          "stringSet" : {
+            "state" : "translated",
+            "values" : [
+              "${applicationName}-இல் ${podcast} கேள்"
+            ]
+          }
+        },
+        "te" : {
+          "stringSet" : {
+            "state" : "translated",
+            "values" : [
+              "${applicationName} లో ${podcast} వినండి"
+            ]
+          }
+        },
+        "th" : {
+          "stringSet" : {
+            "state" : "translated",
+            "values" : [
+              "ฟัง ${podcast} บน ${applicationName}"
+            ]
+          }
+        },
+        "tr" : {
+          "stringSet" : {
+            "state" : "translated",
+            "values" : [
+              "${applicationName} üzerinde ${podcast} dinle"
+            ]
+          }
+        },
+        "uk" : {
+          "stringSet" : {
+            "state" : "translated",
+            "values" : [
+              "Слухати ${podcast} у ${applicationName}"
+            ]
+          }
+        },
+        "ur" : {
+          "stringSet" : {
+            "state" : "translated",
+            "values" : [
+              "${applicationName} پر ${podcast} سنیں"
+            ]
+          }
+        },
+        "vi" : {
+          "stringSet" : {
+            "state" : "translated",
+            "values" : [
+              "Nghe ${podcast} trên ${applicationName}"
+            ]
+          }
+        },
+        "zh-Hans" : {
+          "stringSet" : {
+            "state" : "translated",
+            "values" : [
+              "用${applicationName}收听${podcast}"
+            ]
+          }
+        },
+        "zh-Hant" : {
+          "stringSet" : {
+            "state" : "translated",
+            "values" : [
+              "用${applicationName}收聽${podcast}"
+            ]
+          }
+        }
+      }
+    },
+    "Listen to ${station} on ${applicationName}" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "ar" : {
+          "stringSet" : {
+            "state" : "translated",
+            "values" : [
+              "الاستماع إلى ${station} على ${applicationName}"
+            ]
+          }
+        },
+        "bn" : {
+          "stringSet" : {
+            "state" : "translated",
+            "values" : [
+              "${applicationName}-এ ${station} শুনুন"
+            ]
+          }
+        },
+        "ca" : {
+          "stringSet" : {
+            "state" : "translated",
+            "values" : [
+              "Escolta ${station} a ${applicationName}"
+            ]
+          }
+        },
+        "cs" : {
+          "stringSet" : {
+            "state" : "translated",
+            "values" : [
+              "Poslouchat ${station} v ${applicationName}"
+            ]
+          }
+        },
+        "da" : {
+          "stringSet" : {
+            "state" : "translated",
+            "values" : [
+              "Lyt til ${station} i ${applicationName}"
+            ]
+          }
+        },
+        "de" : {
+          "stringSet" : {
+            "state" : "translated",
+            "values" : [
+              "${station} in ${applicationName} hören"
+            ]
+          }
+        },
+        "el" : {
+          "stringSet" : {
+            "state" : "translated",
+            "values" : [
+              "Ακρόαση ${station} στο ${applicationName}"
+            ]
+          }
+        },
+        "en" : {
+          "stringSet" : {
+            "state" : "translated",
+            "values" : [
+              "Listen to ${station} on ${applicationName}"
+            ]
+          }
+        },
+        "en-AU" : {
+          "stringSet" : {
+            "state" : "translated",
+            "values" : [
+              "Listen to ${station} on ${applicationName}"
+            ]
+          }
+        },
+        "en-CA" : {
+          "stringSet" : {
+            "state" : "translated",
+            "values" : [
+              "Listen to ${station} on ${applicationName}"
+            ]
+          }
+        },
+        "en-GB" : {
+          "stringSet" : {
+            "state" : "translated",
+            "values" : [
+              "Listen to ${station} on ${applicationName}"
+            ]
+          }
+        },
+        "es" : {
+          "stringSet" : {
+            "state" : "translated",
+            "values" : [
+              "Escuchar ${station} en ${applicationName}"
+            ]
+          }
+        },
+        "fi" : {
+          "stringSet" : {
+            "state" : "translated",
+            "values" : [
+              "Kuuntele ${station} sovelluksessa ${applicationName}"
+            ]
+          }
+        },
+        "fr" : {
+          "stringSet" : {
+            "state" : "translated",
+            "values" : [
+              "Écouter ${station} sur ${applicationName}"
+            ]
+          }
+        },
+        "fr-CA" : {
+          "stringSet" : {
+            "state" : "translated",
+            "values" : [
+              "Écouter ${station} sur ${applicationName}"
+            ]
+          }
+        },
+        "gu" : {
+          "stringSet" : {
+            "state" : "translated",
+            "values" : [
+              "${applicationName} પર ${station} સાંભળો"
+            ]
+          }
+        },
+        "he" : {
+          "stringSet" : {
+            "state" : "translated",
+            "values" : [
+              "האזן ל-${station} ב-${applicationName}"
+            ]
+          }
+        },
+        "hi" : {
+          "stringSet" : {
+            "state" : "translated",
+            "values" : [
+              "${applicationName} पर ${station} सुनें"
+            ]
+          }
+        },
+        "hr" : {
+          "stringSet" : {
+            "state" : "translated",
+            "values" : [
+              "Slušaj ${station} u ${applicationName}"
+            ]
+          }
+        },
+        "hu" : {
+          "stringSet" : {
+            "state" : "translated",
+            "values" : [
+              "${station} hallgatása a ${applicationName} alkalmazásban"
+            ]
+          }
+        },
+        "id" : {
+          "stringSet" : {
+            "state" : "translated",
+            "values" : [
+              "Dengarkan ${station} di ${applicationName}"
+            ]
+          }
+        },
+        "it" : {
+          "stringSet" : {
+            "state" : "translated",
+            "values" : [
+              "Ascolta ${station} su ${applicationName}"
+            ]
+          }
+        },
+        "ja" : {
+          "stringSet" : {
+            "state" : "translated",
+            "values" : [
+              "${applicationName}で${station}を聴く"
+            ]
+          }
+        },
+        "kn" : {
+          "stringSet" : {
+            "state" : "translated",
+            "values" : [
+              "${applicationName} ನಲ್ಲಿ ${station} ಕೇಳಿ"
+            ]
+          }
+        },
+        "ko" : {
+          "stringSet" : {
+            "state" : "translated",
+            "values" : [
+              "${applicationName}에서 ${station} 듣기"
+            ]
+          }
+        },
+        "ml" : {
+          "stringSet" : {
+            "state" : "translated",
+            "values" : [
+              "${applicationName}-ൽ ${station} കേൾക്കുക"
+            ]
+          }
+        },
+        "mr" : {
+          "stringSet" : {
+            "state" : "translated",
+            "values" : [
+              "${applicationName} वर ${station} ऐका"
+            ]
+          }
+        },
+        "ms" : {
+          "stringSet" : {
+            "state" : "translated",
+            "values" : [
+              "Dengar ${station} di ${applicationName}"
+            ]
+          }
+        },
+        "nb" : {
+          "stringSet" : {
+            "state" : "translated",
+            "values" : [
+              "Lytt til ${station} i ${applicationName}"
+            ]
+          }
+        },
+        "nl" : {
+          "stringSet" : {
+            "state" : "translated",
+            "values" : [
+              "Luister naar ${station} in ${applicationName}"
+            ]
+          }
+        },
+        "or" : {
+          "stringSet" : {
+            "state" : "translated",
+            "values" : [
+              "${applicationName} ରେ ${station} ଶୁଣନ୍ତୁ"
+            ]
+          }
+        },
+        "pa" : {
+          "stringSet" : {
+            "state" : "translated",
+            "values" : [
+              "${applicationName} ਉੱਤੇ ${station} ਸੁਣੋ"
+            ]
+          }
+        },
+        "pl" : {
+          "stringSet" : {
+            "state" : "translated",
+            "values" : [
+              "Słuchaj ${station} w ${applicationName}"
+            ]
+          }
+        },
+        "pt" : {
+          "stringSet" : {
+            "state" : "translated",
+            "values" : [
+              "Ouvir ${station} no ${applicationName}"
+            ]
+          }
+        },
+        "pt-BR" : {
+          "stringSet" : {
+            "state" : "translated",
+            "values" : [
+              "Ouvir ${station} no ${applicationName}"
+            ]
+          }
+        },
+        "pt-PT" : {
+          "stringSet" : {
+            "state" : "translated",
+            "values" : [
+              "Ouvir ${station} no ${applicationName}"
+            ]
+          }
+        },
+        "ro" : {
+          "stringSet" : {
+            "state" : "translated",
+            "values" : [
+              "Ascultă ${station} în ${applicationName}"
+            ]
+          }
+        },
+        "ru" : {
+          "stringSet" : {
+            "state" : "translated",
+            "values" : [
+              "Слушать ${station} в ${applicationName}"
+            ]
+          }
+        },
+        "sk" : {
+          "stringSet" : {
+            "state" : "translated",
+            "values" : [
+              "Počúvať ${station} v ${applicationName}"
+            ]
+          }
+        },
+        "sl" : {
+          "stringSet" : {
+            "state" : "translated",
+            "values" : [
+              "Poslušaj ${station} v ${applicationName}"
+            ]
+          }
+        },
+        "sv" : {
+          "stringSet" : {
+            "state" : "translated",
+            "values" : [
+              "Lyssna på ${station} i ${applicationName}"
+            ]
+          }
+        },
+        "ta" : {
+          "stringSet" : {
+            "state" : "translated",
+            "values" : [
+              "${applicationName}-இல் ${station} கேள்"
+            ]
+          }
+        },
+        "te" : {
+          "stringSet" : {
+            "state" : "translated",
+            "values" : [
+              "${applicationName} లో ${station} వినండి"
+            ]
+          }
+        },
+        "th" : {
+          "stringSet" : {
+            "state" : "translated",
+            "values" : [
+              "ฟัง ${station} บน ${applicationName}"
+            ]
+          }
+        },
+        "tr" : {
+          "stringSet" : {
+            "state" : "translated",
+            "values" : [
+              "${applicationName} üzerinde ${station} dinle"
+            ]
+          }
+        },
+        "uk" : {
+          "stringSet" : {
+            "state" : "translated",
+            "values" : [
+              "Слухати ${station} у ${applicationName}"
+            ]
+          }
+        },
+        "ur" : {
+          "stringSet" : {
+            "state" : "translated",
+            "values" : [
+              "${applicationName} پر ${station} سنیں"
+            ]
+          }
+        },
+        "vi" : {
+          "stringSet" : {
+            "state" : "translated",
+            "values" : [
+              "Nghe ${station} trên ${applicationName}"
+            ]
+          }
+        },
+        "zh-Hans" : {
+          "stringSet" : {
+            "state" : "translated",
+            "values" : [
+              "用${applicationName}收听${station}"
+            ]
+          }
+        },
+        "zh-Hant" : {
+          "stringSet" : {
+            "state" : "translated",
+            "values" : [
+              "用${applicationName}收聽${station}"
+            ]
+          }
+        }
+      }
+    },
+    "Play ${applicationName}" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "ar" : {
+          "stringSet" : {
+            "state" : "translated",
+            "values" : [
+              "تشغيل ${applicationName}"
+            ]
+          }
+        },
+        "bn" : {
+          "stringSet" : {
+            "state" : "translated",
+            "values" : [
+              "${applicationName} চালান"
+            ]
+          }
+        },
+        "ca" : {
+          "stringSet" : {
+            "state" : "translated",
+            "values" : [
+              "Reprodueix ${applicationName}"
+            ]
+          }
+        },
+        "cs" : {
+          "stringSet" : {
+            "state" : "translated",
+            "values" : [
+              "Přehrát ${applicationName}"
+            ]
+          }
+        },
+        "da" : {
+          "stringSet" : {
+            "state" : "translated",
+            "values" : [
+              "Afspil ${applicationName}"
+            ]
+          }
+        },
+        "de" : {
+          "stringSet" : {
+            "state" : "translated",
+            "values" : [
+              "${applicationName} abspielen"
+            ]
+          }
+        },
+        "el" : {
+          "stringSet" : {
+            "state" : "translated",
+            "values" : [
+              "Αναπαραγωγή ${applicationName}"
+            ]
+          }
+        },
+        "en" : {
+          "stringSet" : {
+            "state" : "translated",
+            "values" : [
+              "Play ${applicationName}"
+            ]
+          }
+        },
+        "en-AU" : {
+          "stringSet" : {
+            "state" : "translated",
+            "values" : [
+              "Play ${applicationName}"
+            ]
+          }
+        },
+        "en-CA" : {
+          "stringSet" : {
+            "state" : "translated",
+            "values" : [
+              "Play ${applicationName}"
+            ]
+          }
+        },
+        "en-GB" : {
+          "stringSet" : {
+            "state" : "translated",
+            "values" : [
+              "Play ${applicationName}"
+            ]
+          }
+        },
+        "es" : {
+          "stringSet" : {
+            "state" : "translated",
+            "values" : [
+              "Reproducir ${applicationName}"
+            ]
+          }
+        },
+        "fi" : {
+          "stringSet" : {
+            "state" : "translated",
+            "values" : [
+              "Toista ${applicationName}"
+            ]
+          }
+        },
+        "fr" : {
+          "stringSet" : {
+            "state" : "translated",
+            "values" : [
+              "Lire ${applicationName}"
+            ]
+          }
+        },
+        "fr-CA" : {
+          "stringSet" : {
+            "state" : "translated",
+            "values" : [
+              "Lire ${applicationName}"
+            ]
+          }
+        },
+        "gu" : {
+          "stringSet" : {
+            "state" : "translated",
+            "values" : [
+              "${applicationName} ચલાવો"
+            ]
+          }
+        },
+        "he" : {
+          "stringSet" : {
+            "state" : "translated",
+            "values" : [
+              "נגן את ${applicationName}"
+            ]
+          }
+        },
+        "hi" : {
+          "stringSet" : {
+            "state" : "translated",
+            "values" : [
+              "${applicationName} चलाएँ"
+            ]
+          }
+        },
+        "hr" : {
+          "stringSet" : {
+            "state" : "translated",
+            "values" : [
+              "Reproduciraj ${applicationName}"
+            ]
+          }
+        },
+        "hu" : {
+          "stringSet" : {
+            "state" : "translated",
+            "values" : [
+              "${applicationName} lejátszása"
+            ]
+          }
+        },
+        "id" : {
+          "stringSet" : {
+            "state" : "translated",
+            "values" : [
+              "Putar ${applicationName}"
+            ]
+          }
+        },
+        "it" : {
+          "stringSet" : {
+            "state" : "translated",
+            "values" : [
+              "Riproduci ${applicationName}"
+            ]
+          }
+        },
+        "ja" : {
+          "stringSet" : {
+            "state" : "translated",
+            "values" : [
+              "${applicationName}を再生"
+            ]
+          }
+        },
+        "kn" : {
+          "stringSet" : {
+            "state" : "translated",
+            "values" : [
+              "${applicationName} ಪ್ಲೇ ಮಾಡಿ"
+            ]
+          }
+        },
+        "ko" : {
+          "stringSet" : {
+            "state" : "translated",
+            "values" : [
+              "${applicationName} 재생"
+            ]
+          }
+        },
+        "ml" : {
+          "stringSet" : {
+            "state" : "translated",
+            "values" : [
+              "${applicationName} പ്ലേ ചെയ്യുക"
+            ]
+          }
+        },
+        "mr" : {
+          "stringSet" : {
+            "state" : "translated",
+            "values" : [
+              "${applicationName} प्ले करा"
+            ]
+          }
+        },
+        "ms" : {
+          "stringSet" : {
+            "state" : "translated",
+            "values" : [
+              "Main ${applicationName}"
+            ]
+          }
+        },
+        "nb" : {
+          "stringSet" : {
+            "state" : "translated",
+            "values" : [
+              "Spill av ${applicationName}"
+            ]
+          }
+        },
+        "nl" : {
+          "stringSet" : {
+            "state" : "translated",
+            "values" : [
+              "Speel ${applicationName} af"
+            ]
+          }
+        },
+        "or" : {
+          "stringSet" : {
+            "state" : "translated",
+            "values" : [
+              "${applicationName} ଚଲାନ୍ତୁ"
+            ]
+          }
+        },
+        "pa" : {
+          "stringSet" : {
+            "state" : "translated",
+            "values" : [
+              "${applicationName} ਚਲਾਓ"
+            ]
+          }
+        },
+        "pl" : {
+          "stringSet" : {
+            "state" : "translated",
+            "values" : [
+              "Odtwórz ${applicationName}"
+            ]
+          }
+        },
+        "pt" : {
+          "stringSet" : {
+            "state" : "translated",
+            "values" : [
+              "Reproduzir ${applicationName}"
+            ]
+          }
+        },
+        "pt-BR" : {
+          "stringSet" : {
+            "state" : "translated",
+            "values" : [
+              "Reproduzir ${applicationName}"
+            ]
+          }
+        },
+        "pt-PT" : {
+          "stringSet" : {
+            "state" : "translated",
+            "values" : [
+              "Reproduzir ${applicationName}"
+            ]
+          }
+        },
+        "ro" : {
+          "stringSet" : {
+            "state" : "translated",
+            "values" : [
+              "Redă ${applicationName}"
+            ]
+          }
+        },
+        "ru" : {
+          "stringSet" : {
+            "state" : "translated",
+            "values" : [
+              "Воспроизвести ${applicationName}"
+            ]
+          }
+        },
+        "sk" : {
+          "stringSet" : {
+            "state" : "translated",
+            "values" : [
+              "Prehrať ${applicationName}"
+            ]
+          }
+        },
+        "sl" : {
+          "stringSet" : {
+            "state" : "translated",
+            "values" : [
+              "Predvajaj ${applicationName}"
+            ]
+          }
+        },
+        "sv" : {
+          "stringSet" : {
+            "state" : "translated",
+            "values" : [
+              "Spela ${applicationName}"
+            ]
+          }
+        },
+        "ta" : {
+          "stringSet" : {
+            "state" : "translated",
+            "values" : [
+              "${applicationName} இயக்கு"
+            ]
+          }
+        },
+        "te" : {
+          "stringSet" : {
+            "state" : "translated",
+            "values" : [
+              "${applicationName} ప్లే చేయండి"
+            ]
+          }
+        },
+        "th" : {
+          "stringSet" : {
+            "state" : "translated",
+            "values" : [
+              "เล่น ${applicationName}"
+            ]
+          }
+        },
+        "tr" : {
+          "stringSet" : {
+            "state" : "translated",
+            "values" : [
+              "${applicationName} çal"
+            ]
+          }
+        },
+        "uk" : {
+          "stringSet" : {
+            "state" : "translated",
+            "values" : [
+              "Відтворити ${applicationName}"
+            ]
+          }
+        },
+        "ur" : {
+          "stringSet" : {
+            "state" : "translated",
+            "values" : [
+              "${applicationName} چلائیں"
+            ]
+          }
+        },
+        "vi" : {
+          "stringSet" : {
+            "state" : "translated",
+            "values" : [
+              "Phát ${applicationName}"
+            ]
+          }
+        },
+        "zh-Hans" : {
+          "stringSet" : {
+            "state" : "translated",
+            "values" : [
+              "播放${applicationName}"
+            ]
+          }
+        },
+        "zh-Hant" : {
+          "stringSet" : {
+            "state" : "translated",
+            "values" : [
+              "播放${applicationName}"
+            ]
+          }
+        }
+      }
+    },
+    "Play ${podcast} on ${applicationName}" : {
+      "localizations" : {
+        "ar" : {
+          "stringSet" : {
+            "state" : "translated",
+            "values" : [
+              "تشغيل ${podcast} على ${applicationName}"
+            ]
+          }
+        },
+        "bn" : {
+          "stringSet" : {
+            "state" : "translated",
+            "values" : [
+              "${applicationName}-এ ${podcast} চালান"
+            ]
+          }
+        },
+        "ca" : {
+          "stringSet" : {
+            "state" : "translated",
+            "values" : [
+              "Reprodueix ${podcast} a ${applicationName}"
+            ]
+          }
+        },
+        "cs" : {
+          "stringSet" : {
+            "state" : "translated",
+            "values" : [
+              "Přehrát ${podcast} v ${applicationName}"
+            ]
+          }
+        },
+        "da" : {
+          "stringSet" : {
+            "state" : "translated",
+            "values" : [
+              "Afspil ${podcast} i ${applicationName}"
+            ]
+          }
+        },
+        "de" : {
+          "stringSet" : {
+            "state" : "translated",
+            "values" : [
+              "${podcast} in ${applicationName} abspielen"
+            ]
+          }
+        },
+        "el" : {
+          "stringSet" : {
+            "state" : "translated",
+            "values" : [
+              "Αναπαραγωγή ${podcast} στο ${applicationName}"
+            ]
+          }
+        },
+        "en" : {
+          "stringSet" : {
+            "state" : "translated",
+            "values" : [
+              "Play ${podcast} on ${applicationName}"
+            ]
+          }
+        },
+        "en-AU" : {
+          "stringSet" : {
+            "state" : "translated",
+            "values" : [
+              "Play ${podcast} on ${applicationName}"
+            ]
+          }
+        },
+        "en-CA" : {
+          "stringSet" : {
+            "state" : "translated",
+            "values" : [
+              "Play ${podcast} on ${applicationName}"
+            ]
+          }
+        },
+        "en-GB" : {
+          "stringSet" : {
+            "state" : "translated",
+            "values" : [
+              "Play ${podcast} on ${applicationName}"
+            ]
+          }
+        },
+        "es" : {
+          "stringSet" : {
+            "state" : "translated",
+            "values" : [
+              "Reproducir ${podcast} en ${applicationName}"
+            ]
+          }
+        },
+        "fi" : {
+          "stringSet" : {
+            "state" : "translated",
+            "values" : [
+              "Toista ${podcast} sovelluksessa ${applicationName}"
+            ]
+          }
+        },
+        "fr" : {
+          "stringSet" : {
+            "state" : "translated",
+            "values" : [
+              "Lire ${podcast} sur ${applicationName}"
+            ]
+          }
+        },
+        "fr-CA" : {
+          "stringSet" : {
+            "state" : "translated",
+            "values" : [
+              "Lire ${podcast} sur ${applicationName}"
+            ]
+          }
+        },
+        "gu" : {
+          "stringSet" : {
+            "state" : "translated",
+            "values" : [
+              "${applicationName} પર ${podcast} ચલાવો"
+            ]
+          }
+        },
+        "he" : {
+          "stringSet" : {
+            "state" : "translated",
+            "values" : [
+              "נגן את ${podcast} ב-${applicationName}"
+            ]
+          }
+        },
+        "hi" : {
+          "stringSet" : {
+            "state" : "translated",
+            "values" : [
+              "${applicationName} पर ${podcast} चलाएँ"
+            ]
+          }
+        },
+        "hr" : {
+          "stringSet" : {
+            "state" : "translated",
+            "values" : [
+              "Reproduciraj ${podcast} u ${applicationName}"
+            ]
+          }
+        },
+        "hu" : {
+          "stringSet" : {
+            "state" : "translated",
+            "values" : [
+              "${podcast} lejátszása a ${applicationName} alkalmazásban"
+            ]
+          }
+        },
+        "id" : {
+          "stringSet" : {
+            "state" : "translated",
+            "values" : [
+              "Putar ${podcast} di ${applicationName}"
+            ]
+          }
+        },
+        "it" : {
+          "stringSet" : {
+            "state" : "translated",
+            "values" : [
+              "Riproduci ${podcast} su ${applicationName}"
+            ]
+          }
+        },
+        "ja" : {
+          "stringSet" : {
+            "state" : "translated",
+            "values" : [
+              "${applicationName}で${podcast}を再生"
+            ]
+          }
+        },
+        "kn" : {
+          "stringSet" : {
+            "state" : "translated",
+            "values" : [
+              "${applicationName} ನಲ್ಲಿ ${podcast} ಪ್ಲೇ ಮಾಡಿ"
+            ]
+          }
+        },
+        "ko" : {
+          "stringSet" : {
+            "state" : "translated",
+            "values" : [
+              "${applicationName}에서 ${podcast} 재생"
+            ]
+          }
+        },
+        "ml" : {
+          "stringSet" : {
+            "state" : "translated",
+            "values" : [
+              "${applicationName}-ൽ ${podcast} പ്ലേ ചെയ്യുക"
+            ]
+          }
+        },
+        "mr" : {
+          "stringSet" : {
+            "state" : "translated",
+            "values" : [
+              "${applicationName} वर ${podcast} प्ले करा"
+            ]
+          }
+        },
+        "ms" : {
+          "stringSet" : {
+            "state" : "translated",
+            "values" : [
+              "Main ${podcast} di ${applicationName}"
+            ]
+          }
+        },
+        "nb" : {
+          "stringSet" : {
+            "state" : "translated",
+            "values" : [
+              "Spill av ${podcast} i ${applicationName}"
+            ]
+          }
+        },
+        "nl" : {
+          "stringSet" : {
+            "state" : "translated",
+            "values" : [
+              "Speel ${podcast} af in ${applicationName}"
+            ]
+          }
+        },
+        "or" : {
+          "stringSet" : {
+            "state" : "translated",
+            "values" : [
+              "${applicationName} ରେ ${podcast} ଚଲାନ୍ତୁ"
+            ]
+          }
+        },
+        "pa" : {
+          "stringSet" : {
+            "state" : "translated",
+            "values" : [
+              "${applicationName} ਉੱਤੇ ${podcast} ਚਲਾਓ"
+            ]
+          }
+        },
+        "pl" : {
+          "stringSet" : {
+            "state" : "translated",
+            "values" : [
+              "Odtwórz ${podcast} w ${applicationName}"
+            ]
+          }
+        },
+        "pt" : {
+          "stringSet" : {
+            "state" : "translated",
+            "values" : [
+              "Reproduzir ${podcast} no ${applicationName}"
+            ]
+          }
+        },
+        "pt-BR" : {
+          "stringSet" : {
+            "state" : "translated",
+            "values" : [
+              "Reproduzir ${podcast} no ${applicationName}"
+            ]
+          }
+        },
+        "pt-PT" : {
+          "stringSet" : {
+            "state" : "translated",
+            "values" : [
+              "Reproduzir ${podcast} no ${applicationName}"
+            ]
+          }
+        },
+        "ro" : {
+          "stringSet" : {
+            "state" : "translated",
+            "values" : [
+              "Redă ${podcast} în ${applicationName}"
+            ]
+          }
+        },
+        "ru" : {
+          "stringSet" : {
+            "state" : "translated",
+            "values" : [
+              "Воспроизвести ${podcast} в ${applicationName}"
+            ]
+          }
+        },
+        "sk" : {
+          "stringSet" : {
+            "state" : "translated",
+            "values" : [
+              "Prehrať ${podcast} v ${applicationName}"
+            ]
+          }
+        },
+        "sl" : {
+          "stringSet" : {
+            "state" : "translated",
+            "values" : [
+              "Predvajaj ${podcast} v ${applicationName}"
+            ]
+          }
+        },
+        "sv" : {
+          "stringSet" : {
+            "state" : "translated",
+            "values" : [
+              "Spela ${podcast} i ${applicationName}"
+            ]
+          }
+        },
+        "ta" : {
+          "stringSet" : {
+            "state" : "translated",
+            "values" : [
+              "${applicationName}-இல் ${podcast} இயக்கு"
+            ]
+          }
+        },
+        "te" : {
+          "stringSet" : {
+            "state" : "translated",
+            "values" : [
+              "${applicationName} లో ${podcast} ప్లే చేయండి"
+            ]
+          }
+        },
+        "th" : {
+          "stringSet" : {
+            "state" : "translated",
+            "values" : [
+              "เล่น ${podcast} บน ${applicationName}"
+            ]
+          }
+        },
+        "tr" : {
+          "stringSet" : {
+            "state" : "translated",
+            "values" : [
+              "${applicationName} üzerinde ${podcast} çal"
+            ]
+          }
+        },
+        "uk" : {
+          "stringSet" : {
+            "state" : "translated",
+            "values" : [
+              "Відтворити ${podcast} у ${applicationName}"
+            ]
+          }
+        },
+        "ur" : {
+          "stringSet" : {
+            "state" : "translated",
+            "values" : [
+              "${applicationName} پر ${podcast} چلائیں"
+            ]
+          }
+        },
+        "vi" : {
+          "stringSet" : {
+            "state" : "translated",
+            "values" : [
+              "Phát ${podcast} trên ${applicationName}"
+            ]
+          }
+        },
+        "zh-Hans" : {
+          "stringSet" : {
+            "state" : "translated",
+            "values" : [
+              "用${applicationName}播放${podcast}"
+            ]
+          }
+        },
+        "zh-Hant" : {
+          "stringSet" : {
+            "state" : "translated",
+            "values" : [
+              "用${applicationName}播放${podcast}"
+            ]
+          }
+        }
+      }
+    },
+    "Play ${station} on ${applicationName}" : {
+      "localizations" : {
+        "ar" : {
+          "stringSet" : {
+            "state" : "translated",
+            "values" : [
+              "تشغيل ${station} على ${applicationName}"
+            ]
+          }
+        },
+        "bn" : {
+          "stringSet" : {
+            "state" : "translated",
+            "values" : [
+              "${applicationName}-এ ${station} চালান"
+            ]
+          }
+        },
+        "ca" : {
+          "stringSet" : {
+            "state" : "translated",
+            "values" : [
+              "Reprodueix ${station} a ${applicationName}"
+            ]
+          }
+        },
+        "cs" : {
+          "stringSet" : {
+            "state" : "translated",
+            "values" : [
+              "Přehrát ${station} v ${applicationName}"
+            ]
+          }
+        },
+        "da" : {
+          "stringSet" : {
+            "state" : "translated",
+            "values" : [
+              "Afspil ${station} i ${applicationName}"
+            ]
+          }
+        },
+        "de" : {
+          "stringSet" : {
+            "state" : "translated",
+            "values" : [
+              "${station} in ${applicationName} abspielen"
+            ]
+          }
+        },
+        "el" : {
+          "stringSet" : {
+            "state" : "translated",
+            "values" : [
+              "Αναπαραγωγή ${station} στο ${applicationName}"
+            ]
+          }
+        },
+        "en" : {
+          "stringSet" : {
+            "state" : "translated",
+            "values" : [
+              "Play ${station} on ${applicationName}"
+            ]
+          }
+        },
+        "en-AU" : {
+          "stringSet" : {
+            "state" : "translated",
+            "values" : [
+              "Play ${station} on ${applicationName}"
+            ]
+          }
+        },
+        "en-CA" : {
+          "stringSet" : {
+            "state" : "translated",
+            "values" : [
+              "Play ${station} on ${applicationName}"
+            ]
+          }
+        },
+        "en-GB" : {
+          "stringSet" : {
+            "state" : "translated",
+            "values" : [
+              "Play ${station} on ${applicationName}"
+            ]
+          }
+        },
+        "es" : {
+          "stringSet" : {
+            "state" : "translated",
+            "values" : [
+              "Reproducir ${station} en ${applicationName}"
+            ]
+          }
+        },
+        "fi" : {
+          "stringSet" : {
+            "state" : "translated",
+            "values" : [
+              "Toista ${station} sovelluksessa ${applicationName}"
+            ]
+          }
+        },
+        "fr" : {
+          "stringSet" : {
+            "state" : "translated",
+            "values" : [
+              "Lire ${station} sur ${applicationName}"
+            ]
+          }
+        },
+        "fr-CA" : {
+          "stringSet" : {
+            "state" : "translated",
+            "values" : [
+              "Lire ${station} sur ${applicationName}"
+            ]
+          }
+        },
+        "gu" : {
+          "stringSet" : {
+            "state" : "translated",
+            "values" : [
+              "${applicationName} પર ${station} ચલાવો"
+            ]
+          }
+        },
+        "he" : {
+          "stringSet" : {
+            "state" : "translated",
+            "values" : [
+              "נגן את ${station} ב-${applicationName}"
+            ]
+          }
+        },
+        "hi" : {
+          "stringSet" : {
+            "state" : "translated",
+            "values" : [
+              "${applicationName} पर ${station} चलाएँ"
+            ]
+          }
+        },
+        "hr" : {
+          "stringSet" : {
+            "state" : "translated",
+            "values" : [
+              "Reproduciraj ${station} u ${applicationName}"
+            ]
+          }
+        },
+        "hu" : {
+          "stringSet" : {
+            "state" : "translated",
+            "values" : [
+              "${station} lejátszása a ${applicationName} alkalmazásban"
+            ]
+          }
+        },
+        "id" : {
+          "stringSet" : {
+            "state" : "translated",
+            "values" : [
+              "Putar ${station} di ${applicationName}"
+            ]
+          }
+        },
+        "it" : {
+          "stringSet" : {
+            "state" : "translated",
+            "values" : [
+              "Riproduci ${station} su ${applicationName}"
+            ]
+          }
+        },
+        "ja" : {
+          "stringSet" : {
+            "state" : "translated",
+            "values" : [
+              "${applicationName}で${station}を再生"
+            ]
+          }
+        },
+        "kn" : {
+          "stringSet" : {
+            "state" : "translated",
+            "values" : [
+              "${applicationName} ನಲ್ಲಿ ${station} ಪ್ಲೇ ಮಾಡಿ"
+            ]
+          }
+        },
+        "ko" : {
+          "stringSet" : {
+            "state" : "translated",
+            "values" : [
+              "${applicationName}에서 ${station} 재생"
+            ]
+          }
+        },
+        "ml" : {
+          "stringSet" : {
+            "state" : "translated",
+            "values" : [
+              "${applicationName}-ൽ ${station} പ്ലേ ചെയ്യുക"
+            ]
+          }
+        },
+        "mr" : {
+          "stringSet" : {
+            "state" : "translated",
+            "values" : [
+              "${applicationName} वर ${station} प्ले करा"
+            ]
+          }
+        },
+        "ms" : {
+          "stringSet" : {
+            "state" : "translated",
+            "values" : [
+              "Main ${station} di ${applicationName}"
+            ]
+          }
+        },
+        "nb" : {
+          "stringSet" : {
+            "state" : "translated",
+            "values" : [
+              "Spill av ${station} i ${applicationName}"
+            ]
+          }
+        },
+        "nl" : {
+          "stringSet" : {
+            "state" : "translated",
+            "values" : [
+              "Speel ${station} af in ${applicationName}"
+            ]
+          }
+        },
+        "or" : {
+          "stringSet" : {
+            "state" : "translated",
+            "values" : [
+              "${applicationName} ରେ ${station} ଚଲାନ୍ତୁ"
+            ]
+          }
+        },
+        "pa" : {
+          "stringSet" : {
+            "state" : "translated",
+            "values" : [
+              "${applicationName} ਉੱਤੇ ${station} ਚਲਾਓ"
+            ]
+          }
+        },
+        "pl" : {
+          "stringSet" : {
+            "state" : "translated",
+            "values" : [
+              "Odtwórz ${station} w ${applicationName}"
+            ]
+          }
+        },
+        "pt" : {
+          "stringSet" : {
+            "state" : "translated",
+            "values" : [
+              "Reproduzir ${station} no ${applicationName}"
+            ]
+          }
+        },
+        "pt-BR" : {
+          "stringSet" : {
+            "state" : "translated",
+            "values" : [
+              "Reproduzir ${station} no ${applicationName}"
+            ]
+          }
+        },
+        "pt-PT" : {
+          "stringSet" : {
+            "state" : "translated",
+            "values" : [
+              "Reproduzir ${station} no ${applicationName}"
+            ]
+          }
+        },
+        "ro" : {
+          "stringSet" : {
+            "state" : "translated",
+            "values" : [
+              "Redă ${station} în ${applicationName}"
+            ]
+          }
+        },
+        "ru" : {
+          "stringSet" : {
+            "state" : "translated",
+            "values" : [
+              "Воспроизвести ${station} в ${applicationName}"
+            ]
+          }
+        },
+        "sk" : {
+          "stringSet" : {
+            "state" : "translated",
+            "values" : [
+              "Prehrať ${station} v ${applicationName}"
+            ]
+          }
+        },
+        "sl" : {
+          "stringSet" : {
+            "state" : "translated",
+            "values" : [
+              "Predvajaj ${station} v ${applicationName}"
+            ]
+          }
+        },
+        "sv" : {
+          "stringSet" : {
+            "state" : "translated",
+            "values" : [
+              "Spela ${station} i ${applicationName}"
+            ]
+          }
+        },
+        "ta" : {
+          "stringSet" : {
+            "state" : "translated",
+            "values" : [
+              "${applicationName}-இல் ${station} இயக்கு"
+            ]
+          }
+        },
+        "te" : {
+          "stringSet" : {
+            "state" : "translated",
+            "values" : [
+              "${applicationName} లో ${station} ప్లే చేయండి"
+            ]
+          }
+        },
+        "th" : {
+          "stringSet" : {
+            "state" : "translated",
+            "values" : [
+              "เล่น ${station} บน ${applicationName}"
+            ]
+          }
+        },
+        "tr" : {
+          "stringSet" : {
+            "state" : "translated",
+            "values" : [
+              "${applicationName} üzerinde ${station} çal"
+            ]
+          }
+        },
+        "uk" : {
+          "stringSet" : {
+            "state" : "translated",
+            "values" : [
+              "Відтворити ${station} у ${applicationName}"
+            ]
+          }
+        },
+        "ur" : {
+          "stringSet" : {
+            "state" : "translated",
+            "values" : [
+              "${applicationName} پر ${station} چلائیں"
+            ]
+          }
+        },
+        "vi" : {
+          "stringSet" : {
+            "state" : "translated",
+            "values" : [
+              "Phát ${station} trên ${applicationName}"
+            ]
+          }
+        },
+        "zh-Hans" : {
+          "stringSet" : {
+            "state" : "translated",
+            "values" : [
+              "用${applicationName}播放${station}"
+            ]
+          }
+        },
+        "zh-Hant" : {
+          "stringSet" : {
+            "state" : "translated",
+            "values" : [
+              "用${applicationName}播放${station}"
+            ]
+          }
+        }
+      }
+    },
+    "Resume ${applicationName}" : {
+      "localizations" : {
+        "ar" : {
+          "stringSet" : {
+            "state" : "translated",
+            "values" : [
+              "استئناف ${applicationName}"
+            ]
+          }
+        },
+        "bn" : {
+          "stringSet" : {
+            "state" : "translated",
+            "values" : [
+              "${applicationName} পুনরায় শুরু করুন"
+            ]
+          }
+        },
+        "ca" : {
+          "stringSet" : {
+            "state" : "translated",
+            "values" : [
+              "Reprèn ${applicationName}"
+            ]
+          }
+        },
+        "cs" : {
+          "stringSet" : {
+            "state" : "translated",
+            "values" : [
+              "Pokračovat v ${applicationName}"
+            ]
+          }
+        },
+        "da" : {
+          "stringSet" : {
+            "state" : "translated",
+            "values" : [
+              "Genoptag ${applicationName}"
+            ]
+          }
+        },
+        "de" : {
+          "stringSet" : {
+            "state" : "translated",
+            "values" : [
+              "${applicationName} fortsetzen"
+            ]
+          }
+        },
+        "el" : {
+          "stringSet" : {
+            "state" : "translated",
+            "values" : [
+              "Συνέχιση ${applicationName}"
+            ]
+          }
+        },
+        "en" : {
+          "stringSet" : {
+            "state" : "translated",
+            "values" : [
+              "Resume ${applicationName}"
+            ]
+          }
+        },
+        "en-AU" : {
+          "stringSet" : {
+            "state" : "translated",
+            "values" : [
+              "Resume ${applicationName}"
+            ]
+          }
+        },
+        "en-CA" : {
+          "stringSet" : {
+            "state" : "translated",
+            "values" : [
+              "Resume ${applicationName}"
+            ]
+          }
+        },
+        "en-GB" : {
+          "stringSet" : {
+            "state" : "translated",
+            "values" : [
+              "Resume ${applicationName}"
+            ]
+          }
+        },
+        "es" : {
+          "stringSet" : {
+            "state" : "translated",
+            "values" : [
+              "Reanudar ${applicationName}"
+            ]
+          }
+        },
+        "fi" : {
+          "stringSet" : {
+            "state" : "translated",
+            "values" : [
+              "Jatka ${applicationName}"
+            ]
+          }
+        },
+        "fr" : {
+          "stringSet" : {
+            "state" : "translated",
+            "values" : [
+              "Reprendre ${applicationName}"
+            ]
+          }
+        },
+        "fr-CA" : {
+          "stringSet" : {
+            "state" : "translated",
+            "values" : [
+              "Reprendre ${applicationName}"
+            ]
+          }
+        },
+        "gu" : {
+          "stringSet" : {
+            "state" : "translated",
+            "values" : [
+              "${applicationName} ફરી શરૂ કરો"
+            ]
+          }
+        },
+        "he" : {
+          "stringSet" : {
+            "state" : "translated",
+            "values" : [
+              "המשך את ${applicationName}"
+            ]
+          }
+        },
+        "hi" : {
+          "stringSet" : {
+            "state" : "translated",
+            "values" : [
+              "${applicationName} फिर से शुरू करें"
+            ]
+          }
+        },
+        "hr" : {
+          "stringSet" : {
+            "state" : "translated",
+            "values" : [
+              "Nastavi ${applicationName}"
+            ]
+          }
+        },
+        "hu" : {
+          "stringSet" : {
+            "state" : "translated",
+            "values" : [
+              "${applicationName} folytatása"
+            ]
+          }
+        },
+        "id" : {
+          "stringSet" : {
+            "state" : "translated",
+            "values" : [
+              "Lanjutkan ${applicationName}"
+            ]
+          }
+        },
+        "it" : {
+          "stringSet" : {
+            "state" : "translated",
+            "values" : [
+              "Riprendi ${applicationName}"
+            ]
+          }
+        },
+        "ja" : {
+          "stringSet" : {
+            "state" : "translated",
+            "values" : [
+              "${applicationName}を再開"
+            ]
+          }
+        },
+        "kn" : {
+          "stringSet" : {
+            "state" : "translated",
+            "values" : [
+              "${applicationName} ಮುಂದುವರಿಸಿ"
+            ]
+          }
+        },
+        "ko" : {
+          "stringSet" : {
+            "state" : "translated",
+            "values" : [
+              "${applicationName} 재개"
+            ]
+          }
+        },
+        "ml" : {
+          "stringSet" : {
+            "state" : "translated",
+            "values" : [
+              "${applicationName} തുടരുക"
+            ]
+          }
+        },
+        "mr" : {
+          "stringSet" : {
+            "state" : "translated",
+            "values" : [
+              "${applicationName} पुन्हा सुरू करा"
+            ]
+          }
+        },
+        "ms" : {
+          "stringSet" : {
+            "state" : "translated",
+            "values" : [
+              "Sambung ${applicationName}"
+            ]
+          }
+        },
+        "nb" : {
+          "stringSet" : {
+            "state" : "translated",
+            "values" : [
+              "Gjenoppta ${applicationName}"
+            ]
+          }
+        },
+        "nl" : {
+          "stringSet" : {
+            "state" : "translated",
+            "values" : [
+              "Hervat ${applicationName}"
+            ]
+          }
+        },
+        "or" : {
+          "stringSet" : {
+            "state" : "translated",
+            "values" : [
+              "${applicationName} ପୁଣି ଆରମ୍ଭ କରନ୍ତୁ"
+            ]
+          }
+        },
+        "pa" : {
+          "stringSet" : {
+            "state" : "translated",
+            "values" : [
+              "${applicationName} ਮੁੜ ਸ਼ੁਰੂ ਕਰੋ"
+            ]
+          }
+        },
+        "pl" : {
+          "stringSet" : {
+            "state" : "translated",
+            "values" : [
+              "Wznów ${applicationName}"
+            ]
+          }
+        },
+        "pt" : {
+          "stringSet" : {
+            "state" : "translated",
+            "values" : [
+              "Retomar ${applicationName}"
+            ]
+          }
+        },
+        "pt-BR" : {
+          "stringSet" : {
+            "state" : "translated",
+            "values" : [
+              "Retomar ${applicationName}"
+            ]
+          }
+        },
+        "pt-PT" : {
+          "stringSet" : {
+            "state" : "translated",
+            "values" : [
+              "Retomar ${applicationName}"
+            ]
+          }
+        },
+        "ro" : {
+          "stringSet" : {
+            "state" : "translated",
+            "values" : [
+              "Reia ${applicationName}"
+            ]
+          }
+        },
+        "ru" : {
+          "stringSet" : {
+            "state" : "translated",
+            "values" : [
+              "Возобновить ${applicationName}"
+            ]
+          }
+        },
+        "sk" : {
+          "stringSet" : {
+            "state" : "translated",
+            "values" : [
+              "Pokračovať v ${applicationName}"
+            ]
+          }
+        },
+        "sl" : {
+          "stringSet" : {
+            "state" : "translated",
+            "values" : [
+              "Nadaljuj ${applicationName}"
+            ]
+          }
+        },
+        "sv" : {
+          "stringSet" : {
+            "state" : "translated",
+            "values" : [
+              "Återuppta ${applicationName}"
+            ]
+          }
+        },
+        "ta" : {
+          "stringSet" : {
+            "state" : "translated",
+            "values" : [
+              "${applicationName} தொடரவும்"
+            ]
+          }
+        },
+        "te" : {
+          "stringSet" : {
+            "state" : "translated",
+            "values" : [
+              "${applicationName} కొనసాగించండి"
+            ]
+          }
+        },
+        "th" : {
+          "stringSet" : {
+            "state" : "translated",
+            "values" : [
+              "เล่น ${applicationName} ต่อ"
+            ]
+          }
+        },
+        "tr" : {
+          "stringSet" : {
+            "state" : "translated",
+            "values" : [
+              "${applicationName} uygulamasını sürdür"
+            ]
+          }
+        },
+        "uk" : {
+          "stringSet" : {
+            "state" : "translated",
+            "values" : [
+              "Відновити ${applicationName}"
+            ]
+          }
+        },
+        "ur" : {
+          "stringSet" : {
+            "state" : "translated",
+            "values" : [
+              "${applicationName} دوبارہ شروع کریں"
+            ]
+          }
+        },
+        "vi" : {
+          "stringSet" : {
+            "state" : "translated",
+            "values" : [
+              "Tiếp tục ${applicationName}"
+            ]
+          }
+        },
+        "zh-Hans" : {
+          "stringSet" : {
+            "state" : "translated",
+            "values" : [
+              "继续播放${applicationName}"
+            ]
+          }
+        },
+        "zh-Hant" : {
+          "stringSet" : {
+            "state" : "translated",
+            "values" : [
+              "繼續播放${applicationName}"
+            ]
+          }
+        }
+      }
+    }
+  },
+  "version" : "1.0"
+}

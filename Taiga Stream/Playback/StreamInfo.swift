@@ -182,6 +182,48 @@ public class StreamInfo: NSObject, ObservableObject {
 		IcecastProvider(),
 	]
 
+	enum LastPlayedKind: String {
+		case radio
+		case podcast
+	}
+
+	private static let lastPlayedKindKey = "LastPlayedKindKey"
+	private static let lastPlayedStationIDKey = "LastPlayedStationIDKey"
+	private static let lastPlayedStationURLKey = "LastPlayedStationURLKey"
+	private static let lastPlayedPodcastIDKey = "LastPlayedPodcastIDKey"
+
+	var lastPlayedKind: LastPlayedKind? {
+		streamState.string(forKey: Self.lastPlayedKindKey)
+			.flatMap(LastPlayedKind.init(rawValue:))
+	}
+
+	var lastPlayedStationID: UUID? {
+		streamState.string(forKey: Self.lastPlayedStationIDKey)
+			.flatMap(UUID.init(uuidString:))
+	}
+
+	var lastPlayedStationURL: String? {
+		streamState.string(forKey: Self.lastPlayedStationURLKey)
+	}
+
+	var lastPlayedPodcastID: UUID? {
+		streamState.string(forKey: Self.lastPlayedPodcastIDKey)
+			.flatMap(UUID.init(uuidString:))
+	}
+
+	func recordLastPlayedStation(_ station: RadioStation) {
+		streamState.set(LastPlayedKind.radio.rawValue, forKey: Self.lastPlayedKindKey)
+		streamState.set(station.id.uuidString, forKey: Self.lastPlayedStationIDKey)
+		streamState.set(station.url, forKey: Self.lastPlayedStationURLKey)
+		streamState.synchronize()
+	}
+
+	func recordLastPlayedPodcast(_ podcast: Podcast) {
+		streamState.set(LastPlayedKind.podcast.rawValue, forKey: Self.lastPlayedKindKey)
+		streamState.set(podcast.id.uuidString, forKey: Self.lastPlayedPodcastIDKey)
+		streamState.synchronize()
+	}
+
 	var currentStream: Int {
 		get { streamState.integer(forKey: "CurrentStreamKey") }
 		set {
@@ -191,9 +233,11 @@ public class StreamInfo: NSObject, ObservableObject {
 	}
 
 	func fallbackTitle(forSlot slot: Int) -> String {
-		guard slot >= 1, slot <= stations.count else { return "Stream \(slot)" }
+		guard slot >= 1, slot <= stations.count else {
+			return String(localized: "Stream \(slot)")
+		}
 		let name = stations[slot - 1].name.trimmingCharacters(in: .whitespaces)
-		return name.isEmpty ? "Stream \(slot)" : name
+		return name.isEmpty ? String(localized: "Stream \(slot)") : name
 	}
 
 	func resetKnownNowPlaying() {
@@ -240,28 +284,29 @@ public class StreamInfo: NSObject, ObservableObject {
 		}
 	}
 
+	private static func runRemoteResume(
+		_ operation: @escaping @MainActor () async -> Void
+	) {
+		ProcessInfo.processInfo.performExpiringActivity(
+			withReason: "ResumePlayback"
+		) { expired in
+			guard !expired else { return }
+			let semaphore = DispatchSemaphore(value: 0)
+			Task { @MainActor in
+				await operation()
+				semaphore.signal()
+			}
+			_ = semaphore.wait(timeout: .now() + 10)
+		}
+	}
+
 	private func commandCenter() {
 		let commandCenter = MPRemoteCommandCenter.shared()
 		commandCenter.playCommand.isEnabled = true
 		commandCenter.playCommand.addTarget { [weak self] _ in
-			guard let self else { return .commandFailed }
-			if PodcastPlayer.shared.isActive {
-				Task { await PodcastPlayer.shared.resume() }
-				return .success
-			}
-			self.audioPlayer.play()
-			if let streamUrl = self.currentStreamUrl {
-				self.startPlaybackHeartbeat()
-				self.startMetadataPolling(streamUrl: streamUrl)
-				if !self.lastKnownTitle.isEmpty {
-					self.updateNowPlaying(
-						artist: self.lastKnownArtist,
-						title: self.lastKnownTitle
-					)
-					if let artwork = self.lastKnownArtwork {
-						self.applyArtwork(artwork, isReal: self.hasRealArtwork)
-					}
-				}
+			guard self != nil else { return .commandFailed }
+			Self.runRemoteResume {
+				await PlayStream.shared.resumeLastPlayed()
 			}
 			return .success
 		}
@@ -284,7 +329,13 @@ public class StreamInfo: NSObject, ObservableObject {
 		commandCenter.togglePlayPauseCommand.addTarget { [weak self] _ in
 			guard let self else { return .commandFailed }
 			if PodcastPlayer.shared.isActive {
-				Task { await PodcastPlayer.shared.togglePlayPause() }
+				if self.isPlaying {
+					PodcastPlayer.shared.pause()
+				} else {
+					Self.runRemoteResume {
+						await PodcastPlayer.shared.resume()
+					}
+				}
 				return .success
 			}
 			if self.isPlaying {
@@ -294,22 +345,8 @@ public class StreamInfo: NSObject, ObservableObject {
 				Self.deactivateAudioSession()
 				self.clearNowPlaying()
 			} else {
-				self.audioPlayer.play()
-				if let streamUrl = self.currentStreamUrl {
-					self.startPlaybackHeartbeat()
-					self.startMetadataPolling(streamUrl: streamUrl)
-					if !self.lastKnownTitle.isEmpty {
-						self.updateNowPlaying(
-							artist: self.lastKnownArtist,
-							title: self.lastKnownTitle
-						)
-						if let artwork = self.lastKnownArtwork {
-							self.applyArtwork(
-								artwork,
-								isReal: self.hasRealArtwork
-							)
-						}
-					}
+				Self.runRemoteResume {
+					await PlayStream.shared.resumeLastPlayed()
 				}
 			}
 			return .success
@@ -1175,17 +1212,27 @@ public class StreamInfo: NSObject, ObservableObject {
 		)
 		.receive(on: DispatchQueue.main)
 		.sink { [weak self] notification in
-			guard let userInfo = notification.userInfo,
+			guard let self,
+				let userInfo = notification.userInfo,
 				let typeValue = userInfo[AVAudioSessionRouteChangeReasonKey]
 					as? UInt,
 				let type = AVAudioSession.RouteChangeReason(rawValue: typeValue)
 			else { return }
-			if type == .categoryChange,
+			if type == .oldDeviceUnavailable {
+				if PodcastPlayer.shared.isActive {
+					PodcastPlayer.shared.pause()
+				} else if self.isPlaying {
+					self.audioPlayer.pause()
+					self.stopPlaybackHeartbeat()
+					self.stopMetadataPolling()
+					self.clearNowPlaying()
+				}
+			} else if type == .categoryChange,
 				AVAudioSession.sharedInstance()
 					.secondaryAudioShouldBeSilencedHint
 			{
-				self?.isPlaying = false
-				self?.audioPlayer.pause()
+				self.isPlaying = false
+				self.audioPlayer.pause()
 			}
 		}
 		.store(in: &sessionCancellables)

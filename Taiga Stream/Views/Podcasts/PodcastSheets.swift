@@ -64,8 +64,15 @@ struct PodcastOptionsSheet: View {
 	@Binding var manualUrl: String
 	@Binding var manualName: String
 	@EnvironmentObject var library: PodcastLibrary
+	@State private var confirmingClear = false
 
 	var podcast: Podcast { library.podcast(at: index) }
+
+	private var podcastName: String {
+		let trimmed = podcast.name.trimmingCharacters(in: .whitespaces)
+		return trimmed.isEmpty
+			? String(localized: "Podcast \(index + 1)") : trimmed
+	}
 
 	var body: some View {
 		NavigationStack {
@@ -87,8 +94,7 @@ struct PodcastOptionsSheet: View {
 					}
 					if !podcast.feedUrl.isEmpty {
 						SheetButton(title: "Clear", role: .destructive) {
-							library.clearPodcast(at: index)
-							isPresented = false
+							confirmingClear = true
 						}
 					}
 					SheetButton(title: "Cancel") {
@@ -101,6 +107,13 @@ struct PodcastOptionsSheet: View {
 			.navigationTitle("Podcast \(index + 1)")
 			.navigationBarTitleDisplayMode(.inline)
 			.containerBackground(Color.sheetBackground, for: .navigation)
+			.alert("Clear \(podcastName)?", isPresented: $confirmingClear) {
+				Button("Clear", role: .destructive) {
+					library.clearPodcast(at: index)
+					isPresented = false
+				}
+				Button("Cancel", role: .cancel) {}
+			}
 		}
 	}
 }

@@ -81,6 +81,25 @@ final class PodcastPlayer: ObservableObject {
 		await start(episode, of: podcast)
 	}
 
+	func startOrResume(podcastID: UUID) async {
+		guard let podcast = library.podcast(id: podcastID),
+			!podcast.feedUrl.isEmpty
+		else { return }
+		if activePodcastID == podcast.id {
+			if streamInfo.isPlaying { return }
+			if let activeEpisode,
+				activeEpisode.id == library.currentEpisode(for: podcast)?.id
+			{
+				await resume()
+				return
+			}
+		}
+		guard let episode = await library.resolveEpisode(for: podcast) else {
+			return
+		}
+		await start(episode, of: podcast)
+	}
+
 	private func start(_ episode: PodcastEpisode, of podcast: Podcast) async {
 		guard let url = URL(string: episode.audioUrl) else { return }
 		saveProgress()
@@ -101,6 +120,7 @@ final class PodcastPlayer: ObservableObject {
 		activePodcastID = podcast.id
 		activeEpisode = episode
 		currentPodcast = library.number(of: podcast.id) ?? 0
+		data.recordLastPlayedPodcast(podcast)
 		duration = episode.duration
 		var resumeAt = library.savedPosition(
 			podcastID: podcast.id,
